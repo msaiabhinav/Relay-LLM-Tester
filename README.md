@@ -1,8 +1,8 @@
-# Relay - LLM Comparison Lab
+# Relay — LLM Comparison Lab
 
 A developer-focused workspace for comparing large language models side by side using the same prompt. Relay streams independent responses through OpenRouter and exposes run-level telemetry, helping developers evaluate model behavior, latency, token usage, and estimated inference cost.
 
-**Next.js 16 � React 19 � TypeScript � OpenRouter � SSE**
+**Next.js 16 · React 19 · TypeScript · OpenRouter · SSE**
 
 ## Why Relay?
 

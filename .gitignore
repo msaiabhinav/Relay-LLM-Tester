@@ -1,0 +1,26 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Secrets and local configuration
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+
+# Local tooling
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Next.js generated type declarations
+next-env.d.ts
